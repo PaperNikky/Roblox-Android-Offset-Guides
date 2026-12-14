@@ -28,6 +28,17 @@ string `FireAllClients can only be called from the server`, first xref
 .rodata:000000000040D492                                         ; sub_4E58D26+1FB↓o
 ```
 
+# FireProximityPrompt
+
+string `ProximityPrompt_Triggered`, first xref
+
+```asm
+.rodata:000000000056F2A1 aProximitypromp_6 db 'ProximityPrompt_Triggered',0
+.rodata:000000000056F2A1                                         ; DATA XREF: sub_4DA92B6+40D↓o
+```
+
+so the offset is 0x4DA92B6
+
 # InvokeServer
 
 string `InvokeServer can only be called from the client`, first xref
