@@ -40,8 +40,8 @@ v1, v2... - automatically generated variables
 
 .text - Region in memory which contains actual machine instructions, that means all the functions are located there
 
-.data - Region where executable stores global and static variables, can be modified runtime
+.data - Region where library stores global and static variables, can be modified runtime
 
-.rdata - Read Only Data, region in memory which is read-only, contains all strings in the binary, cannot be modified runtime
+.rodata - Read only data, region in memory which is read only, contains all strings in the binary, cannot be modified runtime
 
-.pdata - Procedure Data, contains `RUNTIME_FUNCTION` which IDA uses to find where function starts/ends, cannot be modified runtime
+.eh_frame - exception handling frame, contains unwind info which IDA uses to find where functions start/end
