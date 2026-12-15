@@ -18,6 +18,8 @@ Main **Windows** repository can be found here: [Roblox-Offset-Guides-for-educati
 # DISCLAIMER
 
 > [!CAUTION]
+> This is my "fun" side project, so it will not be updated as fast as main Windows repository.
+> 
 > What is provided in this repository is purely for **educational purposes**, the author **does not support any types of client modification**.
 >
 > **The author takes no liability or responsibility** for how information provided in this repository is used. As stated before, the author is completely against client modifications.
