@@ -35,6 +35,8 @@ Roblox™ employees and engineers are directly allowed to use this repository to
 >
 >**EMAIL:** [nikky@nikky.me](mailto:nikky@nikky.me)
 >
+> **I PROVIDE HELP ONLY WITH MY GUIDES, PLEASE DON'T DM ME FOR UNRELATED STUFF**
+> 
 >**Do not be scared to contact me if you have questions or issues, I'm always happy to help!**
 
 If you found this interesting, a star would be appreciated.
