@@ -35,7 +35,7 @@ first xref and first sub is the offset
 
 shift f4 search for ``typeinfo for'RBX::Graphics::FastClusterEntity``
 
-```asmn
+```asm
 .data.rel.ro:0000000006EA1A28 `vtable for'RBX::Graphics::FastClusterEntity dq 0 ; offset to this
 .data.rel.ro:0000000006EA1A30                 dq offset `typeinfo for'RBX::Graphics::FastClusterEntity
 .data.rel.ro:0000000006EA1A38 off_6EA1A38     dq offset sub_5146840   ; DATA XREF: sub_5146302+DA↑o
