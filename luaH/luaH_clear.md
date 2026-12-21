@@ -69,4 +69,4 @@ __int64 __fastcall sub_4581EAD(__int64 a1)
   return 0;
 }
 ```
-sub_ above return 0 is luaH_clear, so the offset is 0x3435881
+sub_ above return 0 is luaH_clear, so the offset is 0x24C0C7E
