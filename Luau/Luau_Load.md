@@ -1,6 +1,6 @@
 # Luau Load
 
-string `=config"` first xref decompile it
+string `=config` first xref decompile it
 
 ```c
     v11 = *((_QWORD *)a2 + 1);
