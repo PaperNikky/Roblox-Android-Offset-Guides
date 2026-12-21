@@ -2,7 +2,7 @@
 
 string `foreachi` first data xref
 
-```c
+```asm
 .data.rel.ro:0000000006DCFFC0                 dq offset aForeachi     ; "foreachi"
 .data.rel.ro:0000000006DCFFC8                 dq offset sub_4581655
 .data.rel.ro:0000000006DCFFD0                 dq offset aGetn         ; "getn"
