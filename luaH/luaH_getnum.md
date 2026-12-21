@@ -1,4 +1,4 @@
-# 
+# luaH_getnum
 
 string `too many results to unpack` first xref decompile
 
