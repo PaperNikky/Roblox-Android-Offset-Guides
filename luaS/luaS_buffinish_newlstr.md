@@ -1,6 +1,6 @@
 # luaS_buffinish/luaS_newlstr
 
-string ` function `, specifically with spaces on start and on end, first xref decompile
+string `" function "`, specifically with spaces (no quotes) on start and on end, first xref decompile
 
 ```c
         sub_2405A50(a1: &v25, a2: " function ", a3: 10);
