@@ -1,4 +1,4 @@
-# luaG_typeerror
+# luaG_typeerrorL
 
 string `attempt to %s a %s value`, first xref
 
