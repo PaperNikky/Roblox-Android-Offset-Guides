@@ -25,7 +25,7 @@ that sub_344CF2B is the last rva, double click
   sub_230A725(a1, a2: *(_QWORD *)(*(_QWORD *)(a1 + 72) + 88LL), a3: 8LL * *(int *)(*(_QWORD *)(a1 + 72) + 72LL), a4: 0);
 ```
 
-there's only one rva which is an arg of some function, double clickthat arg rva
+there's only one rva which is an arg of some function, double click that arg rva
 
 ```c
 char __fastcall sub_3436162(__int64 a1, __int64 a2, __int64 a3)
