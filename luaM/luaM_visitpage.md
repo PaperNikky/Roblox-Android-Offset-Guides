@@ -59,4 +59,4 @@ __int64 __fastcall sub_3434C04(__int64 a1, __int64 a2, __int64 a3)
 }
 ```
 
-basically there's three subs, and all of em are luaM_visitpage
+basically one sub_ called three times, and all of em are luaM_visitpage
