@@ -11,6 +11,8 @@ Main **Windows** repository can be found here: [Roblox-Offset-Guides-for-educati
 >
 > **Updated to 2.749.1427** (latest)
 >
+> Architecture is x86_64, others are untested, but I'm sure that they should work fine.
+> 
 > **Work In Progress.**
 >
 > Please refer to [Explanation.md](https://github.com/papernikky/Roblox-Android-Offset-Guides/blob/main/Explanation.md) if you don't understand the keybinds or terminology used in my guides. If questions remain, feel free to reach out to me.
