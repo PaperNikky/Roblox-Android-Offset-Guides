@@ -1,6 +1,6 @@
 # luaS_hash/luaS_resize
 
-take luaS_buffinish (i have (guide)[https://github.com/PaperNikky/Roblox-Android-Offset-Guides/blob/main/luaS/luaS_buffinish_newlstr.md] on it) and just decompile it
+take luaS_buffinish (i have [guide](https://github.com/PaperNikky/Roblox-Android-Offset-Guides/blob/main/luaS/luaS_buffinish_newlstr.md) on it) and just decompile it
 
 ```c
 __int64 __fastcall sub_24C05FB(__int64 a1, __int64 a2)
