@@ -62,7 +62,7 @@ string `GetChildren`, first xref
 .rodata:00000000004A8AAC aGetchildren    db 'GetChildren',0      ; DATA XREF: sub_1BE1D23+10BD↓o
 ```
 
-**UPPORCASED** one
+**UPPERCASED** one
 
 # PushInstance
 
