@@ -9,7 +9,7 @@ Main **Windows** repository can be found here: [Roblox-Offset-Guides-for-educati
 
 > [!NOTE]
 >
-> **Updated to 2.749.1427** (latest)
+> **Updated to 2.749.1427** (previous)
 >
 > Architecture is x86_64, others are untested, but I'm sure that they should work fine.
 > 
