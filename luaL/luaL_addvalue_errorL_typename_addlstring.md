@@ -22,10 +22,10 @@ __int64 __fastcall sub_24D9841(__int64 a1, __int64 a2, unsigned int a3, __int64 
   v10 = sub_245847A(a1, a2: 1, a3); // lua_rawgeti (unrelated)
   if ( v10 != 3 && v10 != 5 )
   {
-    v11 = sub_24F200B(a1, a2: 0xFFFFFFFFLL);
-    sub_35463CD(
+    v11 = sub_24F200B(a1, a2: 0xFFFFFFFFLL); // luaL_typename
+    sub_35463CD( // luaL_errorL
       a1,
-      a2: (unsigned int)"invalid value (%s) at index %d in table for 'concat'", // luaL_errorL
+      a2: (unsigned int)"invalid value (%s) at index %d in table for 'concat'", 
       a3: v11,
       a4: a3,
       a5: v12,
@@ -38,6 +38,6 @@ firt return rva in the luaL_addlstring
 
 sub that has the string as second arg is luaL_errorL
 
+right above luaL_errorL is the luaL_typename
+
 last return is luaL_addvalue
-
-
