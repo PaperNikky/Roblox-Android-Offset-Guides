@@ -11,6 +11,8 @@ Main **Windows** repository can be found here: [Roblox-Offset-Guides-for-educati
 >
 > **Updated to 2.749.1427** (previous)
 >
+> **🎄 Taking a Christmas break. Updates will resume after the holidays.**
+>
 > Architecture is x86_64, others are untested, but I'm sure that they should work fine.
 > 
 > **Work In Progress.**
